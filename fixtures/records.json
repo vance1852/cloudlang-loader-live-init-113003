@@ -21,6 +21,14 @@
     {
       "id": "experimental",
       "root": "lazy"
+    },
+    {
+      "id": "legal-cycle",
+      "root": "ping"
+    },
+    {
+      "id": "eager-cycle",
+      "root": "premature"
     }
   ],
   "events": [

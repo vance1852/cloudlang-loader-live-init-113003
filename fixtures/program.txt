@@ -3,3 +3,7 @@ module view live { import rate from core; export live show = read rate; }
 module wrap object { import show from view; export snapshot = read show; }
 module lazy live { await addon; export ok = 1; }
 module addon live { await lazy; export ok = 1; }
+module ping live { import pong from pop; export ping = 1; }
+module pop live { import ping from ping; export live pong = read ping; }
+module premature live { import b from unset; export a = read b; }
+module unset live { import a from premature; export b = read a; }
