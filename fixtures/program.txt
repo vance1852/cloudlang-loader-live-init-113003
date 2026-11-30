@@ -1,5 +1,5 @@
 module core live { export rate; init rate = 2; register "unit"; }
-module view live { import rate from core; export show = read rate; }
-module wrap object { import show from view; export snapshot = show; }
+module view live { import rate from core; export live show = read rate; }
+module wrap object { import show from view; export snapshot = read show; }
 module lazy live { await addon; export ok = 1; }
 module addon live { await lazy; export ok = 1; }

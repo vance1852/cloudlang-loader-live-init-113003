@@ -4,7 +4,7 @@ fixtures/program.txt 保存源声明或示例规程。fixtures/records.json 保�
 
 ## 交换约定
 
-示例为输入草案，可扩展语法。read 查当前真实值。object 钩子可登记 getter 时保存实时性，固定导出的旧目标无该能力。register 为可观察宿主动作。
+示例为输入草案，可扩展语法。export live 的表达式在消费时读取，普通 export 在初始化时求值一次。read 查当前真实值。object 的 getter 可保存实时性，固定导出的旧目标无该能力。register 为可观察宿主动作。
 
 ## 读取资料
 
