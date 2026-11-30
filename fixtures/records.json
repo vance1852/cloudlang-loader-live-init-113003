@@ -1,0 +1,70 @@
+{
+  "targets": {
+    "live": {
+      "getter": true
+    },
+    "legacy": {
+      "getter": false
+    }
+  },
+  "entries": [
+    {
+      "id": "direct",
+      "root": "view",
+      "requiresLive": true
+    },
+    {
+      "id": "legacy",
+      "root": "wrap",
+      "requiresLive": false
+    },
+    {
+      "id": "experimental",
+      "root": "lazy"
+    }
+  ],
+  "events": [
+    {
+      "device": "host",
+      "kind": "load",
+      "instance": "A",
+      "entry": "direct"
+    },
+    {
+      "device": "host",
+      "kind": "load",
+      "instance": "A",
+      "entry": "legacy"
+    },
+    {
+      "device": "core",
+      "kind": "set",
+      "instance": "A",
+      "binding": "rate",
+      "value": 3
+    },
+    {
+      "device": "host",
+      "kind": "invoke",
+      "instance": "A",
+      "entry": "direct"
+    },
+    {
+      "device": "host",
+      "kind": "invoke",
+      "instance": "A",
+      "entry": "legacy"
+    },
+    {
+      "device": "host",
+      "kind": "load",
+      "instance": "B",
+      "entry": "direct"
+    }
+  ],
+  "examples": [
+    "live read before assignment",
+    "mutual await",
+    "alias export through two hops"
+  ]
+}
