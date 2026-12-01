@@ -1,0 +1,11 @@
+{
+  "targets": [
+    { "id": "live", "getter": true },
+    { "id": "legacy", "getter": false }
+  ],
+  "entries": [
+    { "id": "legal-cycle", "root": "entry-legal" },
+    { "id": "eager-cycle", "root": "tdz-a" },
+    { "id": "self-cycle", "root": "self-loop" }
+  ]
+}

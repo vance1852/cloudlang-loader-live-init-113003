@@ -1,0 +1,24 @@
+{
+  "name": "synthesis-module-toolchain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "合成插件的小型模块语言、离线打包与加载工具：实时绑定、宿主对象导出、循环依赖裁决、按需导入与实例作用域",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build:fixture": "node src/cli.mjs build fixtures/program.txt programs/fixture.config.json dist/fixture",
+    "build:all": "node scripts/build-all.mjs"
+  },
+  "exports": {
+    "./lang/lexer": "./src/lang/lexer.mjs",
+    "./lang/parser": "./src/lang/parser.mjs",
+    "./compiler/analyzer": "./src/compiler/analyzer.mjs",
+    "./compiler/linker": "./src/compiler/linker.mjs",
+    "./compiler/codegen": "./src/compiler/codegen.mjs",
+    "./compiler/pack": "./src/compiler/pack.mjs",
+    "./runtime/host": "./src/runtime/host.mjs"
+  }
+}

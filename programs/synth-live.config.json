@@ -1,0 +1,11 @@
+{
+  "targets": [
+    { "id": "live", "getter": true },
+    { "id": "legacy", "getter": false }
+  ],
+  "entries": [
+    { "id": "direct", "root": "entryA" },
+    { "id": "panel", "root": "panel" },
+    { "id": "math-reexport", "root": "math" }
+  ]
+}

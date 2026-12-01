@@ -1,0 +1,11 @@
+{
+  "targets": [
+    { "id": "live", "getter": true },
+    { "id": "legacy", "getter": false }
+  ],
+  "entries": [
+    { "id": "lazy-ok", "root": "entryB" },
+    { "id": "touch-too-soon", "root": "eager-touch" },
+    { "id": "deadlock", "root": "mutual-a" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "targets": [
+    { "id": "live", "getter": true },
+    { "id": "legacy", "getter": false }
+  ],
+  "entries": [
+    { "id": "direct", "root": "view" },
+    { "id": "legacy", "root": "wrap" },
+    { "id": "experimental", "root": "lazy" },
+    { "id": "legal-cycle", "root": "ping" },
+    { "id": "eager-cycle", "root": "premature" }
+  ]
+}
